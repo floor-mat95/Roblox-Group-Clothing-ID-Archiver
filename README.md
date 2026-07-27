@@ -4,6 +4,8 @@ Made a python script that will, when given a .txt or .docx of Roblox group links
 TO SET UP:
 Install Python 3.14.6
 
+Close the window after finishing the install of Python.
+
 After you finished that, open a CMD window.
 
 Type: pip install requests
